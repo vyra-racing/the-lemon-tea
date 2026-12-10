@@ -31,11 +31,11 @@
     "@lemon-tea/synchronization": "*",
     "@modelcontextprotocol/sdk": "^1.32.2",
     "hono": "^4.13.14",
-    "ws": "^8.18.3",
+    "ws": "^8.23.2",
     "zod": "^4.6.7"
   },
   "devDependencies": {
     "@cloudflare/workers-types": "^5.20261026.1",
-    "wrangler": "^4.153.0"
+    "wrangler": "^4.172.1"
   }
 }
